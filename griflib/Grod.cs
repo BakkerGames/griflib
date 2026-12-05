@@ -388,8 +388,7 @@ public class Grod(string? name = null, string? filePath = null, Grod? parent = n
     #region private methods
 
     /// <summary>
-    /// Compares two dot-delimited key strings using a custom ordering that accounts for special wildcard tokens and
-    /// numeric values.
+    /// Compares two dot-delimited key strings using a custom ordering that accounts for special wildcard tokens and numeric values.
     /// </summary>
     public static int CompareKeys(string x, string y)
     {
