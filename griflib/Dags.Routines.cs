@@ -253,7 +253,7 @@ public partial class Dags
                     }
                     if (indentLevel > 0)
                     {
-                        result.Append(new string('\t', indentLevel));
+                        result.Append('\t', indentLevel);
                     }
                 }
             }
