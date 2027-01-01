@@ -101,7 +101,7 @@ public partial class Dags
         {
             throw new SystemException($"{CLEARBIT_TOKEN}{long1},{long2}): Invalid parameters");
         }
-        var longAnswer = long1 ^ (long)Math.Pow(2, long2);
+        var longAnswer = long1 & (long.MaxValue - (long)Math.Pow(2, long2));
         result.Add(new GrifMessage(MessageType.Internal, longAnswer.ToString()));
     }
 
